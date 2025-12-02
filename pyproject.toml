@@ -1,0 +1,11 @@
+[cli-project]
+
+name="akairo-cli"
+version ="0.1.0"
+description = "Ferramenta CLI para organização de arquivos"
+authors = [{ name="Fábio Júnior"}]
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+akairo-cli = "akairo_cli.main:run"
