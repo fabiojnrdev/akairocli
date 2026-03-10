@@ -8,27 +8,27 @@ O objetivo é agilizar tarefas repetitivas como renomear lotes de arquivos, conv
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
-### ✔ Renomear arquivos em massa
+###  Renomear arquivos em massa
 
 Adiciona um prefixo e renomeia todos os arquivos de um diretório seguindo uma ordem numérica.
 
-### ✔ Converter imagens
+###  Converter imagens
 
 Transforma arquivos JPG, PNG, JPEG, BMP ou GIF para outro formato escolhido.
 
-### ✔ Organizar PDFs
+###  Organizar PDFs
 
 Cria automaticamente subpastas com base na primeira letra do nome de cada PDF e move os arquivos para os diretórios correspondentes.
 
-### ✔ Interface gráfica (GUI)
+###  Interface gráfica (GUI)
 
 Uma janela simples e funcional com barra de progresso, ideal para quem prefere não usar terminal.
 
 ---
 
-## 📂 Estrutura do projeto
+##  Estrutura do projeto
 
 ```
 CLI-PROJECT/
@@ -48,7 +48,7 @@ CLI-PROJECT/
 
 ---
 
-## 🛠 Instalação
+##  Instalação
 
 Clone o repositório:
 
@@ -67,11 +67,11 @@ Tkinter já vem com o Python na maioria das instalações.
 
 ---
 
-## 💻 Como usar
+##  Como usar
 
 ---
 
-### ▶ Usando a GUI
+###  Usando a GUI
 
 Execute:
 
@@ -83,7 +83,7 @@ A janela principal será aberta automaticamente.
 
 ---
 
-### ▶ Usando a CLI
+###  Usando a CLI
 
 #### Renomear arquivos:
 
@@ -105,14 +105,14 @@ python cli.py organize <diretório>
 
 ---
 
-## 🧩 Arquitetura interna
+##  Arquitetura interna
 
 Toda a lógica está no arquivo `core.py`.
 A CLI e a GUI apenas chamam essas funções, mantendo o código limpo, reutilizável e fácil de manter.
 
 ---
 
-## 🚀 Melhorias futuras
+##  Melhorias futuras
 
 * Geração de `.exe` usando PyInstaller
 * Visualização prévia das imagens antes de converter
@@ -122,7 +122,7 @@ A CLI e a GUI apenas chamam essas funções, mantendo o código limpo, reutiliz�
 
 ---
 
-## 📜 Licença MIT
+##  Licença MIT
 
 ```
 MIT License
